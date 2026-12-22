@@ -1,0 +1,36 @@
+{
+  "query": "image quality and person re-identification",
+  "method": "TF-IDF + latent semantic analysis (corpus-local hybrid)",
+  "indexed_passages": 4,
+  "results": [
+    {
+      "document": "vision-notes.pdf",
+      "page": 1,
+      "passage": "Synthetic research note: image quality and person re-identification. Blur and compression can reduce visual features. Compare retrieval performance using controlled degradation and a held-out evaluation split.",
+      "word_start": 0,
+      "score": 0.60546
+    },
+    {
+      "document": "media-notes.pdf",
+      "page": 1,
+      "passage": "Synthetic research note: multilingual media processing. Speech recognition can generate timestamps and captions for interviews. Review linguistic errors and translation accuracy.",
+      "word_start": 0,
+      "score": 0.20673
+    },
+    {
+      "document": "vision-notes.pdf",
+      "page": 2,
+      "passage": "Synthetic note: aggregate tracklet features using a quality-weighted mean. Report retrieval metrics separately for each severity level.",
+      "word_start": 0,
+      "score": 0.16007
+    },
+    {
+      "document": "media-notes.pdf",
+      "page": 2,
+      "passage": "Synthetic note: document retrieval uses lexical matching and semantic embeddings. Cite original excerpts with page provenance.",
+      "word_start": 0,
+      "score": 0.02415
+    }
+  ],
+  "answer_mode": "Extractive evidence: inspect passages and original pages; no generated claim."
+}

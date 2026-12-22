@@ -1,0 +1,6 @@
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+python-multipart>=0.0.18,<1
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+pypdf>=4,<7
